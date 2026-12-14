@@ -1,3 +1,1 @@
-[Evaluation overview Light brown.zip](https://github.com/user-attachments/files/36317161/Evaluation.overview.Light.brown.zip)
-
-<img width="1440" height="2639" alt="image" src="https://github.com/user-attachments/assets/818e7871-c435-4a70-afbf-76f13d71ab75" />
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/25b67cfa-14a9-445f-9264-abe65949b8e0" />
